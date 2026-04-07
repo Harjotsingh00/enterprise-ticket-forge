@@ -1,0 +1,30 @@
+from fastapi import FastAPI
+from models import Action, Observation
+from enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
+
+app = FastAPI(title="EnterpriseTicketForge")
+
+env = EnterpriseTicketForgEnvironment()
+
+@app.get("/reset")
+def reset():
+    return env.reset().model_dump()
+
+@app.post("/step")
+def step(action_dict: dict):
+    action = Action(**action_dict)
+    obs, reward, done, info = env.step(action)
+    return {
+        "observation": obs.model_dump(),
+        "reward": reward,
+        "done": done,
+        "info": info
+    }
+
+@app.get("/state")
+def state():
+    return env.state().model_dump()
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)
