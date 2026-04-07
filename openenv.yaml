@@ -1,0 +1,23 @@
+spec_version: "1"
+name: enterprise_ticket_forge
+description: Enterprise customer support ticket resolution simulator for SaaS companies. Real-world task involving ticket categorization, policy-compliant responses, and multi-turn resolution with deterministic graders and dense rewards.
+type: environment
+runtime: python
+app:
+  module: server.enterprise_ticket_forg_environment
+  class: EnterpriseTicketForgEnvironment
+  port: 8000
+tasks:
+  - name: easy
+    description: Ticket categorization and routing
+    difficulty: easy
+  - name: medium
+    description: Policy-compliant response drafting using knowledge base
+    difficulty: medium
+  - name: hard
+    description: Full multi-turn ticket resolution with clarification and escalation
+    difficulty: hard
+metadata:
+  author: Harjot
+  version: "0.1.0"
+  real_world_task: true
