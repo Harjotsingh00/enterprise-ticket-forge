@@ -2,6 +2,9 @@ from fastapi import FastAPI
 from models import Action, Observation
 from enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
 
+import sys
+print(sys.path)
+
 app = FastAPI(title="EnterpriseTicketForge")
 
 env = EnterpriseTicketForgEnvironment()
