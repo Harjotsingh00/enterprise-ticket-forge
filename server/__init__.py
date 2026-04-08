@@ -1,5 +1,2 @@
-# server/__init__.py - Clean version for OpenEnv
-
-from .enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
-
-__all__ = ["EnterpriseTicketForgEnvironment"]
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
