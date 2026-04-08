@@ -1,3 +1,6 @@
+import sys
+sys.path.insert(0, "/app")
+
 from fastapi import FastAPI
 from models import Action, Observation
 from enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
