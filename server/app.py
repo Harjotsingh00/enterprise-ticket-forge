@@ -2,7 +2,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from fastapi import FastAPI
-from models import Action, Observation
+from server.models import Action, Observation, State, Ticket, TicketCategory
 from enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
 
 app = FastAPI(title="Enterprise Ticket Forge")
