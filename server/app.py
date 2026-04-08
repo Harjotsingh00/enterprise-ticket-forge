@@ -5,7 +5,7 @@ from fastapi import FastAPI
 from server.models import Action, Observation, State, Ticket, TicketCategory
 from server.enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
 
-from typing import dict 
+ 
 
 app = FastAPI(title="Enterprise Ticket Forge")
 
