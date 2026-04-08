@@ -1,6 +1,8 @@
 from typing import Tuple, Dict, Any
 import random
-from ..models import Action, Observation, State, Ticket, TicketCategory
+import sys
+sys.path.insert(0, "/app")
+from models import Action, Observation, State, Ticket, TicketCategory
 
 class EnterpriseTicketForgEnvironment:
     def __init__(self):
