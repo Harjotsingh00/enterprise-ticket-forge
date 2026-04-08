@@ -1,10 +1,7 @@
-import sys
-sys.path.insert(0, "/app")   # Force Python to see models.py in root
-
-from typing import Tuple, Dict, Any
-import random
-
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from models import Action, Observation, State, Ticket, TicketCategory
+
 class EnterpriseTicketForgEnvironment:
     def __init__(self):
         self.reset()
