@@ -7,13 +7,3 @@ app:
   module: server.enterprise_ticket_forg_environment
   class: EnterpriseTicketForgEnvironment
   port: 8000
-tasks:
-  - name: easy
-    description: Ticket categorization and routing
-    difficulty: easy
-  - name: medium
-    description: Policy-compliant response drafting
-    difficulty: medium
-  - name: hard
-    description: Full multi-turn ticket resolution
-    difficulty: hard
