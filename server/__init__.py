@@ -1,16 +1,5 @@
-# Copyright (c) Meta Platforms, Inc. and affiliates.
-# All rights reserved.
-#
-# This source code is licensed under the BSD-style license found in the
-# LICENSE file in the root directory of this source tree.
+# server/__init__.py - Clean version for OpenEnv
 
-"""Enterprise Ticket Forg Environment."""
+from .enterprise_ticket_forg_environment import EnterpriseTicketForgEnvironment
 
-from .client import EnterpriseTicketForgEnv
-from .models import EnterpriseTicketForgAction, EnterpriseTicketForgObservation
-
-__all__ = [
-    "EnterpriseTicketForgAction",
-    "EnterpriseTicketForgObservation",
-    "EnterpriseTicketForgEnv",
-]
+__all__ = ["EnterpriseTicketForgEnvironment"]
